@@ -22,7 +22,7 @@
 - [x] Test project structure
 
 ## Git Setup
-- [ ] Initialize git repository
-- [ ] Create initial commit
-- [ ] Push to GitHub
+- [x] Initialize git repository
+- [x] Create initial commit
+- [ ] Push to GitHub (manual - see instructions below)
 
